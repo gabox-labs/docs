@@ -31,6 +31,11 @@
     "eyebrows": "breadcrumbs"
   },
   "favicon": "/favicon.svg",
+  "banner": {
+    "content": "Gabox closes on 31 December 2026. [See the dates and what to do](/closing)",
+    "type": "warning",
+    "dismissible": false
+  },
   "navigation": {
     "global": {
       "anchors": [
@@ -58,6 +63,7 @@
           {
             "group": "Start here",
             "pages": [
+              "closing",
               "index",
               "how-it-works",
               "parties-and-rules",

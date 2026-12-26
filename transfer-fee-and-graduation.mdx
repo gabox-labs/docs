@@ -24,7 +24,7 @@ flowchart LR
 Good to know:
 
 - The rate is fixed for ever. Nobody can change it, not the creator and not Gabox.
-- Only the machine can withdraw the fees, and only into its own reserve. The creator cannot take them out.
+- Only the machine can withdraw the fees, and only into its own reserve. The creator cannot take them out. When Gabox closes, Gabox takes what is left in the reserve, and later fees can no longer be collected. See [Gabox is closing](/closing).
 - Your prize arrives in full. The machine reserve pays the transfer fee of every prize on top.
 - If collection stops for a while, nothing is lost. The fees wait in the accounts until the next collection.
 
@@ -54,6 +54,10 @@ The prize table, the machine reserve, open draws and referral links carry on unc
 ## Older coins
 
 Coins launched before the transfer fee have no transfer fee. They carry the Gabox transfer hook instead. The hook used to let only Gabox buy on the curve. It now blocks nothing, and Meteora removes it at graduation.
+
+<Warning>
+  The transfer hook closes after 31 December 2026. From then on, nobody can send or sell an older coin that is still on its curve. See [Older coins still on the curve](/closing#older-coins-still-on-the-curve).
+</Warning>
 
 - **On the curve.** The machine sells no packs, and its gifts wait. Holders can still sell, and the creator can still withdraw the prize coins they funded.
 - **After graduation.** The machine sells packs again, with no transfer fee. Older graduated coins, such as \$GABOX, work as before.

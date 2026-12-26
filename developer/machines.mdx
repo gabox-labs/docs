@@ -189,7 +189,7 @@ Every machine has these fields.
 | `vaultAmount` | amount | Coins in the machine reserve (the vault) now. Transfer fees count once they are collected. |
 | `reserved` | amount | Coins that open draws hold in the vault. Free coins are `vaultAmount - reserved`. |
 | `seedTokens` | amount | Coins the creator put in the vault at the start. On a launch machine, the launch seed bought them. See [Seed and jackpot](/seed-and-jackpot). |
-| `seedLocked` | boolean | `true`: nothing can withdraw the seed. A launch seed is always locked. |
+| `seedLocked` | boolean | `true`: the creator cannot withdraw the seed. A launch seed is always locked. When Gabox closes, Gabox takes what is left. See [Gabox is closing](/closing). |
 | `nextSeq` | amount | The sequence number the next pack will get. Each pack on a machine has its own number. |
 
 Only the machine's creator can add more coins to the vault later. The creator can take back what is left of those coins, under the same rule as an unlocked seed. See [After launch](/launch-a-machine#after-launch).
