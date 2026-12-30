@@ -32,7 +32,7 @@
   },
   "favicon": "/favicon.svg",
   "banner": {
-    "content": "Gabox closes on 31 December 2026. [See the dates and what to do](/closing)",
+    "content": "Gabox closed on 30 December 2026. [See what you can still do](/closing)",
     "type": "warning",
     "dismissible": false
   },
